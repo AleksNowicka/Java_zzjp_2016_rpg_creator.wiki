@@ -2,6 +2,8 @@
 ***
 Whole database consists of 4 tables:
 1. User
+
+1. User
 1. Characters
 1. Groups
 1. VisualElements

@@ -5,7 +5,7 @@ In here you'll find application allowing RPG characters creation. Implemented fo
 ##Contents
 1. [User Manual](https://github.com/AleksNowicka/Java_zzjp_2016_rpg_creator/wiki/User-Manual)
 1. [Data Base](https://github.com/AleksNowicka/Java_zzjp_2016_rpg_creator/wiki/Database)
-    1. Structure
+    1. [Structure](https://github.com/AleksNowicka/Java_zzjp_2016_rpg_creator/wiki/Database-Structure)
     1. Implementation
         1. SQLite JDBC Drivers
         1. Database Module

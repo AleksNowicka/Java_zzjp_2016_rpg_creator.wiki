@@ -2,6 +2,7 @@
 ***
 
 In the application there are 8 different windows:
+
 1. Welcome screen
 1. Main screen
 1. Your profile edition screen
